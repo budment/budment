@@ -32,7 +32,7 @@
   "devDependencies": {
     "@budment/tsconfig": "workspace:*",
     "@types/node": "^26.6.11",
-    "ts-proto": "^2.23.9",
+    "ts-proto": "^2.23.13",
     "tsx": "^4.23.15",
     "typescript": "^5.8.0",
     "tsup": "^8.5.1"
